@@ -930,11 +930,6 @@ export const faqs = [
     tags: ["liftkort", "avgift", "betalning"],
   },
   {
-    q: "Hur fungerar statliga Fritidskortet hos er?",
-    a: "IK Lidingö Freeskiers är anslutna till Riksidrottsförbundet och godkänd förening för Fritidskortet. Du kan använda ditt barns fritidskortsaldo för att betala hela eller delar av deltagar- och medlemsavgiften.",
-    tags: ["fritidskortet", "bidrag", "betalning", "riksidrottsforbundet"],
-  },
-  {
     q: "Är mitt barn försäkrat under träningarna?",
     a: "Ja! Alla deltagare med erlagd medlemsavgift är olycksfallsförsäkrade genom Svenska Skidförbundets gemensamma medlemsförsäkring hos Folksam under klubbens organiserade träningar och resor.",
     tags: ["försäkring", "skidförbundet", "folksam", "trygghet"],

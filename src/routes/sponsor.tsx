@@ -93,7 +93,7 @@ function SponsorPage() {
             <li className="flex gap-3"><Users className="size-5 shrink-0 text-primary" /><span><strong className="block text-heading">Kontaktpersoner</strong>Stefan Aaröe &amp; Ann Säiner, IK Lidingö Freeskiers.</span></li>
           </ul>
           <p className="rounded-xl border border-border bg-secondary/50 p-4 text-sm italic">
-            Visste du att IK Lidingö Freeskiers är en ideell förening godkänd för statliga Fritidskortet och ansluten till Svenska Skidförbundet? All sponsring går oavkortat till barnens backverksamhet och ledarutveckling.
+            Visste du att IK Lidingö Freeskiers är en ideell förening ansluten till Svenska Skidförbundet? All sponsring går oavkortat till barnens backverksamhet och ledarutveckling.
           </p>
         </div>
         <div className="lg:col-span-7">

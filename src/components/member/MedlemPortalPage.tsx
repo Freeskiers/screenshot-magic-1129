@@ -10,7 +10,6 @@ import {
   LogOut, 
   Check, 
   Copy, 
-  Sparkles, 
   Calendar, 
   Clock, 
   MapPin, 
@@ -1098,7 +1097,7 @@ export const MedlemPortalPage: React.FC = () => {
                         Trygghet & Rättigheter
                       </span>
                       <h3 className="text-2xl sm:text-3xl font-extrabold text-freeskiers-navy tracking-tight mt-1">
-                        Medlemskap, Försäkring & Fritidskortet
+                        Medlemskap & Försäkring
                       </h3>
                       <p className="text-slate-600 text-sm mt-1">
                         Viktig information om ert medlemskap i IK Lidingö Freeskiers.
@@ -1116,18 +1115,6 @@ export const MedlemPortalPage: React.FC = () => {
                         </div>
                         <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                           Som aktiv medlem i IK Lidingö Freeskiers omfattas åkaren av Svenska Skidförbundets gemensamma medlemsförsäkring hos Folksam. Försäkringen gäller under alla organiserade träningar, klubbresor och tävlingar i Sverige.
-                        </p>
-                      </div>
-
-                      <div className="p-6 rounded-3xl bg-white border border-slate-200 shadow-card">
-                        <div className="flex items-center gap-3 mb-2">
-                          <Sparkles className="w-6 h-6 text-freeskiers-cyan" />
-                          <h4 className="font-black text-lg text-freeskiers-navy">
-                            Statliga Fritidskortet
-                          </h4>
-                        </div>
-                        <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                          Klubben är godkänd förening för Fritidskortet. Du kan tillgodoräkna ditt barns saldo mot medlems- och deltagaravgiften. Kontakta admin@lidingofreeskiers.se om du vill ha hjälp med administrationen.
                         </p>
                       </div>
 

@@ -11,11 +11,6 @@ type Msg = { from: "ekis" | "user"; text: string };
 
 const knowledge: { keys: string[]; answer: string }[] = [
   {
-    keys: ["fritidskort", "bidrag", "stöd"],
-    answer:
-      "Fritidskortet funkar hos oss! Anmäl barnet som vanligt via Anmäl & Boka och registrera sedan aktiviteten i Fritidskortet-appen. Behöver du organisationsnummer eller kvitto hör du av dig till admin@lidingofreeskiers.se.",
-  },
-  {
     keys: ["boka", "anmäl", "plats", "kö"],
     answer:
       "Så bokar du: 1) klicka på Anmäl & Boka, 2) skapa konto, välj grupp (helgskidskola, skidklubb eller höstsäsong), 3) betala. Platserna är först till kvarn och släpps när anmälan öppnar. Privatlektioner erbjuds i mån av tid – skicka en förfrågan via Kontakt.",
@@ -48,7 +43,7 @@ const knowledge: { keys: string[]; answer: string }[] = [
   {
     keys: ["pris", "kostar", "avgift", "medlem"],
     answer:
-      "Säsongens avgifter visas på klubbens anmälningssida när anmälan öppnar. Liftkort ingår inte och köps separat via Ekholmsnäsbacken. Fritidskortet kan användas för deltagar- och medlemsavgifter.",
+      "Säsongens avgifter visas på klubbens anmälningssida när anmälan öppnar. Liftkort ingår inte och köps separat via Ekholmsnäsbacken.",
   },
   {
     keys: ["privat", "tränare", "lektion"],
@@ -87,7 +82,7 @@ function findAnswer(text: string) {
   const t = text.toLowerCase();
   const hit = knowledge.find((k) => k.keys.some((key) => t.includes(key)));
   if (hit) return hit.answer;
-  return "Det där kan jag inte svara på än, men klubben fixar det! Mejla admin@lidingofreeskiers.se eller titta på Kontakt-sidan. Fråga mig gärna om anmälan, priser, utrustning, snöläge, försäkring eller Fritidskortet.";
+  return "Det där kan jag inte svara på än, men klubben fixar det! Mejla admin@lidingofreeskiers.se eller titta på Kontakt-sidan. Fråga mig gärna om anmälan, priser, utrustning, snöläge eller försäkring.";
 }
 
 export function EkisChat() {
@@ -98,7 +93,7 @@ export function EkisChat() {
   const [messages, setMessages] = useState<Msg[]>([
     {
       from: "ekis",
-      text: "Hej! Jag är Ekis, klubbens yeti. Fråga mig om anmälan, priser, utrustning, snöläget, försäkring eller Fritidskortet – eller starta nivåquizet!",
+      text: "Hej! Jag är Ekis, klubbens yeti. Fråga mig om anmälan, priser, utrustning, snöläget eller försäkring – eller starta nivåquizet!",
     },
   ]);
   const endRef = useRef<HTMLDivElement>(null);
@@ -201,7 +196,7 @@ export function EkisChat() {
 
           <div className="border-t border-border bg-background px-3 py-3">
             <div className="mb-2 flex flex-wrap gap-1.5">
-              {["Nivåer", "Utrustning", "Inställt pga väder", "Fritidskortet"].map((chip) => (
+              {["Nivåer", "Utrustning", "Inställt pga väder", "Försäkring"].map((chip) => (
                 <button
                   key={chip}
                   type="button"

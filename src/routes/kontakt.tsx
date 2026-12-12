@@ -13,7 +13,7 @@ export const Route = createFileRoute("/kontakt")({
   head: () => ({
     meta: [
       { title: "Kontakt & FAQ — Lidingö Freeskiers" },
-      { name: "description", content: "Svar på vanliga frågor om utrustning, liftkort, Fritidskortet, försäkring, snö och avbokning. Klubbens mailadresser och karta till Ekholmsnäsbacken." },
+      { name: "description", content: "Svar på vanliga frågor om utrustning, liftkort, försäkring, snö och avbokning. Klubbens mailadresser och karta till Ekholmsnäsbacken." },
       { property: "og:title", content: "Kontakt & FAQ — Lidingö Freeskiers" },
       { property: "og:description", content: "Frågor om nivåer, utrustning, försäkring och avbokning? Ekis svarar." },
       { property: "og:type", content: "website" },
@@ -40,7 +40,7 @@ function ContactPage() {
             <h2 className="text-2xl">Hej! Jag är Ekis</h2>
             <p className="mt-2 max-w-xl text-sm leading-relaxed">
               Här hittar du svar på det föräldrar oftast undrar kring anmälan, utrustning,
-              försäkring och Fritidskortet. Hittar du inte svaret – skriv till oss längre ner.
+              försäkring och avbokning. Hittar du inte svaret – skriv till oss längre ner.
             </p>
           </div>
         </div>
