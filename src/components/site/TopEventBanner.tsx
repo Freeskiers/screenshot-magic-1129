@@ -5,7 +5,7 @@ import { useEffect, useState } from "react";
 import { useCmsContent } from "@/contexts/CmsPreviewContext";
 import { clubEvents, eventLink } from "@/lib/club-data";
 
-const pushed = clubEvents.filter((e) => e.isPushedTop);
+const pushed = clubEvents.filter((e) => e.isPushedTop && !e.hidden);
 
 export function TopEventBanner() {
   const { topBanner } = useCmsContent();

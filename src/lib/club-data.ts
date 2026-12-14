@@ -512,6 +512,8 @@ export type ClubEvent = {
   /** Visas i den roterande toppraden på alla sidor */
   isPushedTop: boolean;
   badge?: string;
+  /** Dold från kalendern och förhandsvisningar tills vidare */
+  hidden?: boolean;
 };
 
 // Synkat mot repo commit f776ca02 (src/data/clubEvents.ts) samt assets/Ekholmsnas_Kalender_2027_med_Parkering_och_OG.xlsx
@@ -556,7 +558,7 @@ export const clubEvents: ClubEvent[] = [
     time: "18:15 – 21:15", location: "Ekholmsnäsbacken, Lidingö", category: "traning", categoryLabel: "Träning (Ons)",
     tagline: "Åk 1–4 onsdag (18.15–19.45) · Åk 5 (19.45–21.15) · Åk 6–9 (19.45–21.15)",
     description: "Ordinarie onsdagsträning i Ekholmsnäsbacken (v. 2). Åk 1–4 onsdag tränar kl. 18.15–19.45 samt Åk 5 och Åk 6–9 kl. 19.45–21.15.",
-    actionLabel: "Se Skidklubben", actionUrl: "/skidklubb", isPushedTop: false, badge: "v. 2",
+    actionLabel: "Se Skidklubben", actionUrl: "/skidklubb", isPushedTop: false, badge: "v. 2", hidden: true,
   },
   {
     id: "var-resa-bortaresa-2027", title: "Familjeläger i Kläppen", shortDate: "14–17 januari 2027",
@@ -572,7 +574,7 @@ export const clubEvents: ClubEvent[] = [
     time: "18:15 – 21:15", location: "Ekholmsnäsbacken, Lidingö", category: "traning", categoryLabel: "Träning (Mån)",
     tagline: "Åk 1–4 måndag (18.15–19.45) · Åk 6–9 (19.45–21.15)",
     description: "Ordinarie måndagsträning i Ekholmsnäsbacken (v. 3). Åk 1–4 måndag tränar kl. 18.15–19.45 och Åk 6–9 kl. 19.45–21.15.",
-    actionLabel: "Se Skidklubben", actionUrl: "/skidklubb", isPushedTop: false, badge: "v. 3",
+    actionLabel: "Se Skidklubben", actionUrl: "/skidklubb", isPushedTop: false, badge: "v. 3", hidden: true,
   },
   {
     id: "traning-2027-01-20", title: "Träning Onsdag: Freeskiers Skidklubb Åk 1–4 (onsdag), Åk 5 & Åk 6–9", shortDate: "Onsdag 20 januari 2027",
@@ -580,7 +582,7 @@ export const clubEvents: ClubEvent[] = [
     time: "18:15 – 21:15", location: "Ekholmsnäsbacken, Lidingö", category: "traning", categoryLabel: "Träning (Ons)",
     tagline: "Åk 1–4 onsdag (18.15–19.45) · Åk 5 (19.45–21.15) · Åk 6–9 (19.45–21.15)",
     description: "Ordinarie onsdagsträning i Ekholmsnäsbacken (v. 3). Åk 1–4 onsdag tränar kl. 18.15–19.45 samt Åk 5 och Åk 6–9 kl. 19.45–21.15.",
-    actionLabel: "Se Skidklubben", actionUrl: "/skidklubb", isPushedTop: false, badge: "v. 3",
+    actionLabel: "Se Skidklubben", actionUrl: "/skidklubb", isPushedTop: false, badge: "v. 3", hidden: true,
   },
   {
     id: "utbildning-park-2027", title: "Utbildning park i Ekholmsnäsbacken", shortDate: "21–22 januari 2027",
@@ -596,7 +598,7 @@ export const clubEvents: ClubEvent[] = [
     time: "18:15 – 21:15", location: "Ekholmsnäsbacken, Lidingö", category: "traning", categoryLabel: "Träning (Mån)",
     tagline: "Åk 1–4 måndag (18.15–19.45) · Åk 6–9 (19.45–21.15)",
     description: "Ordinarie måndagsträning i Ekholmsnäsbacken (v. 4). Åk 1–4 måndag tränar kl. 18.15–19.45 och Åk 6–9 kl. 19.45–21.15.",
-    actionLabel: "Se Skidklubben", actionUrl: "/skidklubb", isPushedTop: false, badge: "v. 4",
+    actionLabel: "Se Skidklubben", actionUrl: "/skidklubb", isPushedTop: false, badge: "v. 4", hidden: true,
   },
   {
     id: "traning-2027-01-27", title: "Träning Onsdag: Freeskiers Skidklubb Åk 1–4 (onsdag), Åk 5 & Åk 6–9", shortDate: "Onsdag 27 januari 2027",
@@ -604,7 +606,7 @@ export const clubEvents: ClubEvent[] = [
     time: "18:15 – 21:15", location: "Ekholmsnäsbacken, Lidingö", category: "traning", categoryLabel: "Träning (Ons)",
     tagline: "Åk 1–4 onsdag (18.15–19.45) · Åk 5 (19.45–21.15) · Åk 6–9 (19.45–21.15)",
     description: "Ordinarie onsdagsträning i Ekholmsnäsbacken (v. 4). Åk 1–4 onsdag tränar kl. 18.15–19.45 samt Åk 5 och Åk 6–9 kl. 19.45–21.15.",
-    actionLabel: "Se Skidklubben", actionUrl: "/skidklubb", isPushedTop: false, badge: "v. 4",
+    actionLabel: "Se Skidklubben", actionUrl: "/skidklubb", isPushedTop: false, badge: "v. 4", hidden: true,
   },
   {
     id: "hss-1-2027-01-30", title: "Helgskidskola – Tillfälle 1", shortDate: "Lördag 30 januari 2027",

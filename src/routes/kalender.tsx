@@ -164,7 +164,7 @@ export function KalenderPage() {
 
   const allEvents = useMemo(() => {
     if (!calendarEvents || calendarEvents.length === 0) {
-      return clubEvents;
+      return clubEvents.filter((e) => !e.hidden);
     }
 
     const cmsIds = new Set(calendarEvents.map((e) => e.id));
@@ -175,7 +175,7 @@ export function KalenderPage() {
 
     const remainingClubEvents = clubEvents.filter((ce) => !cmsIds.has(ce.id));
 
-    return [...cmsClubEvents, ...remainingClubEvents];
+    return [...cmsClubEvents, ...remainingClubEvents].filter((e) => !e.hidden);
   }, [calendarEvents]);
 
   const list = allEvents.filter((e) => {

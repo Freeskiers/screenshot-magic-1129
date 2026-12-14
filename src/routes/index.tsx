@@ -129,7 +129,7 @@ function Home() {
             </Button>
           </div>
           <div className="grid gap-6 md:grid-cols-3">
-            {clubEvents.slice(0, 3).map((ev) => {
+            {clubEvents.filter((e) => !e.hidden).slice(0, 3).map((ev) => {
               return (
                 <article key={ev.id} className="surface-card flex flex-col justify-between bg-card p-6">
                   <div>
