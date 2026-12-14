@@ -551,14 +551,6 @@ export const clubEvents: ClubEvent[] = [
 
   // === JANUARI 2027 ===
   {
-    id: "traning-2027-01-11", title: "Träning Måndag: Freeskiers Skidklubb Åk 1–4 (måndag) & Åk 6–9", shortDate: "Måndag 11 januari 2027",
-    day: "11", month: "JAN", year: "2027", monthIndex: 0, start: "20270111", end: "20270112",
-    time: "18:15 – 21:15", location: "Ekholmsnäsbacken, Lidingö", category: "traning", categoryLabel: "Träning (Mån)",
-    tagline: "Åk 1–4 måndag (18.15–19.45) · Åk 6–9 (19.45–21.15)",
-    description: "Första måndagsträningen i Ekholmsnäsbacken (v. 2). Åk 1–4 måndag tränar kl. 18.15–19.45 och Åk 6–9 kl. 19.45–21.15.",
-    actionLabel: "Se Skidklubben", actionUrl: "/skidklubb", isPushedTop: true, badge: "v. 2 · Träningsstart",
-  },
-  {
     id: "traning-2027-01-13", title: "Träning Onsdag: Freeskiers Skidklubb Åk 1–4 (onsdag), Åk 5 & Åk 6–9", shortDate: "Onsdag 13 januari 2027",
     day: "13", month: "JAN", year: "2027", monthIndex: 0, start: "20270113", end: "20270114",
     time: "18:15 – 21:15", location: "Ekholmsnäsbacken, Lidingö", category: "traning", categoryLabel: "Träning (Ons)",
