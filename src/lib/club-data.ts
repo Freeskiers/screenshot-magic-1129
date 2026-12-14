@@ -559,11 +559,11 @@ export const clubEvents: ClubEvent[] = [
     actionLabel: "Se Skidklubben", actionUrl: "/skidklubb", isPushedTop: false, badge: "v. 2",
   },
   {
-    id: "var-resa-bortaresa-2027", title: "Vår resa (Bortaresa)", shortDate: "14–17 januari 2027",
+    id: "var-resa-bortaresa-2027", title: "Familjeläger i Kläppen", shortDate: "14–17 januari 2027",
     day: "14", month: "JAN", year: "2027", monthIndex: 0, start: "20270114", end: "20270118",
     time: "Torsdag – Söndag", location: "Bortaresa (hemmabacken fri)", category: "lager", categoryLabel: "Resa & Läger",
     tagline: "Klubbens gemensamma bortaresa under vecka 2",
-    description: "Freeskiers bortaresa torsdag 14 januari till söndag 17 januari (v. 2). Påverkar ej Ekholmsnäsbacken.",
+    description: "Freeskiers bortaresa torsdag 14 januari till söndag 17 januari (v. 2). Påverkar ej Ekholmsnäsbacken. Familjelägret är öppet för aktiva medlemmar i åk 1 och uppåt tillsammans med familjemedlemmar. Se separat utskick som gått ut till berörda.",
     actionLabel: "Om klubben", actionUrl: "/om-oss", isPushedTop: false, badge: "v. 2 · Bortaresa",
   },
   {
